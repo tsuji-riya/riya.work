@@ -75,7 +75,6 @@ const works = [
 
 const games = [
   { name: 'Minecraft', emoji: '⛏️' },
-  { name: 'Krunker', emoji: '🔫' },
   { name: 'Getting Over It', emoji: '🪨' },
   { name: 'Drain Simulator', emoji: '🚰' },
   { name: 'VALORANT', emoji: '🎯' },
